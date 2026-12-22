@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1584720694481264690/yya6PZKz4Eo8o16etuWY_asiFzzGExhJDPAscfCj3qyNIwysD0jC8PEHClL7dTWq43o0",
-    "image": "https://images.squarespace-cdn.com/content/v1/554896b6e4b0f35119aa7def/1741194704767-Z4QSGAMVRDSSMENA889P/Key_visual_bagelgate3.jpg?format=2500w", # You can also have a custom image by using a URL argument
+    "image": "https://images.squarespace-cdn.com/content/v1/554896b6e4b0f35119aa7def/1741194704767-Z4QSGAMVRDSSMENA889P/Key_visual_bagelgate3.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 

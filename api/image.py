@@ -1,6 +1,15 @@
 # Discord Image Logger
 # By DeKrypt | https://github.com/dekrypted
+from flask import Flask, jsonify
 
+app = Flask(__name__)
+
+
+@app.route("/", defaults={"path": ""})
+@app.route("/<path:path>")
+def handler(path):
+    # Put your logic here and return a response
+    return jsonify({"message": "Hello from Flask"})
 from http.server import BaseHTTPRequestHandler
 from urllib import parse
 import traceback, requests, base64, httpagentparser
